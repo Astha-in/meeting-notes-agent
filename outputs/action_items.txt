@@ -1,0 +1,5 @@
+Here are the actionable tasks:
+
+1.  Rahul will complete the dashboard UI by 30 June.
+2.  Priya will prepare the testing report before 28 June.
+3.  Arav will finish API integration before 1 July.

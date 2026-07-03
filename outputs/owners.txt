@@ -1,0 +1,13 @@
+Here is the mapping of tasks to their responsible persons:
+
+**Rahul**
+*   Complete the dashboard UI by 30 June.
+
+**Priya**
+*   Prepare the testing report before 28 June.
+
+**Arav**
+*   Finish API integration before 1 July.
+
+**Not Assigned**
+*   No specific tasks are mentioned without an owner in the notes. (The "deployment planning" and "UI improvements" were topics discussed by the team, not individual tasks assigned to unnamed persons.)

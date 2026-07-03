@@ -1,0 +1,9 @@
+Weekly Product Meeting
+
+Rahul will complete the dashboard UI by 30 June.
+
+Priya will prepare the testing report before 28 June.
+
+Arav will finish API integration before 1 July.
+
+The team discussed deployment planning and UI improvements.
